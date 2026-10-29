@@ -294,24 +294,56 @@ export const careers = [
   },
 ] as const;
 
-export const founderHighlights = [
-  "Founder and CTO of Lioran Developer Solutions and Founder of Lioran Group",
-  "Builder focused on databases, backend systems, and developer products",
-  "Public portfolio, GitHub profile, and ecosystem links available",
-  "LDS and LioranDB work are presented as engineering-led efforts rather than personal branding projects",
+export const founderProjects = [
+  {
+    name: "LioranDB",
+    category: "Database systems",
+    description:
+      "A Rust-powered document database in active development, with work across storage, indexing, recovery, APIs, and developer tooling.",
+    href: "/products/liorandb",
+    externalHref: LIORAN_DB_URL,
+    externalLabel: "liorandb.com",
+  },
+  {
+    name: "LioranDB Cloud",
+    category: "Cloud infrastructure",
+    description:
+      "Cloud infrastructure and delivery work related to the LioranDB product and its developer-facing services.",
+    href: LIORAN_DB_URL,
+    externalLabel: "liorandb.com",
+  },
+  {
+    name: "LioranBastion (Lioran S3)",
+    category: "Storage infrastructure",
+    description:
+      "Rust-based object-storage infrastructure focused on storage engines, bounded streaming, and backend operations.",
+    href: "/products/lioran-bastion",
+    externalHref: LIORAN_S3_URL,
+    externalLabel: "liorans3.sbs",
+  },
 ] as const;
 
-export const founderRecognition = [
-  "Featured by Nagpur Post in May 2023",
-  "Featured by Navarashtra, Chandrapur edition, in May 2023",
-  "Featured by Tarun Bharat, Purva Vidarbha edition, in May 2023",
-  "Crest Cyber Olympiad Western Region Rank 17",
-  "Cyber Olympiad State Rank 1",
-  "International Computer Olympiad State Rank 30",
-  "International Mathematics Olympiad State Rank 30",
-  "Participation in the 30th National Children's Science Congress",
-  "Certificate of Excellence in Exam Pe Charcha 2023",
-  "Listed in a public collection of active Indian GitHub contributors",
+export const founderTechnicalFocus = [
+  {
+    title: "Database systems and storage engines",
+    description: "Storage formats, indexing, recovery, and the systems around reliable data access.",
+  },
+  {
+    title: "Rust and backend infrastructure",
+    description: "Backend services and systems software where performance, safety, and operational clarity matter.",
+  },
+  {
+    title: "Distributed systems",
+    description: "Architecture for services and infrastructure that need clear boundaries and predictable behavior.",
+  },
+  {
+    title: "Developer tools and cloud infrastructure",
+    description: "The APIs, tooling, and delivery layers that make infrastructure usable by engineering teams.",
+  },
+  {
+    title: "Full-stack software engineering",
+    description: "Product surfaces that connect infrastructure work to practical developer workflows.",
+  },
 ] as const;
 
 export const humanSitemapLinks: { href: AppRoute; label: string }[] = [

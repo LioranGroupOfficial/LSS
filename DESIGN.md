@@ -429,6 +429,10 @@ Compact developer-ergonomic radii — 8px CTAs, 12px cards. Pill geometry is res
 
 ### Cards
 
+### Founder Profile
+
+The founder page uses a restrained editorial profile pattern rather than a promotional biography. The page opens with a compact identity block, followed by current engineering responsibilities, a short list of selected projects, technical focus areas, and verified links. Use the existing canvas and soft bands, strong hairlines, generous spacing, and text-led rows. Do not add age, school history, awards, vanity metrics, motivational quotes, proficiency percentages, or achievement cards. Project descriptions should stay factual and link to existing internal product pages or verified external properties.
+
 **`feature-card`** — Background `{colors.surface-card}`, text `{colors.ink}`, type `{typography.title-md}`, rounded `{rounded.lg}`, padding 24px, 1px `{colors.hairline-strong}` border.
 
 **`feature-card-dark`** — Dark variant. Background `{colors.surface-dark}`, text `{colors.on-dark}`. Same shape, dark inversion.
